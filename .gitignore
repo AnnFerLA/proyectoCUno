@@ -1,0 +1,33 @@
+# Ignorar ejecutables y librerías compiladas
+*.exe
+*.dll
+*.obj
+*.o
+*.out
+*.lib
+*.a
+
+# Carpetas de compilación
+build/
+bin/
+Debug/
+Release/
+x64/
+x86/
+
+# Archivos/dirs del editor/IDE
+.vscode/
+
+# Archivos temporales y logs
+*.log
+*.tmp
+*.bak
+*.swp
+Thumbs.db
+.DS_Store
+
+# CMake / Make
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
